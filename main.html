@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday My Love ❤️</title>
+    <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body class="birthday-page">
+    <!-- Enhanced music player with playlist -->
+    <div class="music-player">
+        <audio id="bgMusic" loop>
+            <source src="ssstik.io_1742479555775.mp3" type="audio/mp3">
+        </audio>
+        <div class="music-controls">
+            <button id="prevSong" class="music-btn"><i class="fas fa-backward"></i></button>
+            <button id="musicToggle" class="music-btn main-btn"><i class="fas fa-music"></i></button>
+            <button id="nextSong" class="music-btn"><i class="fas fa-forward"></i></button>
+        </div>
+        <div class="song-info">
+            <span id="songTitle">Enjoy the Sound` ❤️</span>
+        </div>
+    </div>
+
+ 
+
+    <div class="birthday-container">
+        <div class="title-section">
+            <h1 class="title">Happy Birthday</h1>
+            <h2 class="subtitle">To My Girlfriend ❤️</h2>
+            <div class="title-decoration">
+                <i class="fas fa-heart"></i>
+                <span class="line"></span>
+                <i class="fas fa-crown"></i>
+                <span class="line"></span>
+                <i class="fas fa-heart"></i>g
+        </div>
+        
+        <div class="message-card">
+            <div class="message-header">
+                <div class="header-decoration">
+                    <i class="fas fa-heart heart-icon"></i>
+                    <div class="sparkles">
+                        <i class="fas fa-sparkles sparkle-left"></i>
+                        <i class="fas fa-sparkles sparkle-right"></i>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="message-content">
+                <div class="typed-container">
+                    <div class="typed-text" id="typedMessage"></div>
+                </div>
+                
+                <div class="love-quotes carousel">
+                    <div class="quote-slider">
+                        <p class="quote-text fade-in">To my amazing partner in life... ❤️</p>
+                        <p class="quote-text fade-in">You make every day feel like a fairy tale ✨</p>
+                        <p class="quote-text fade-in">Your love is the greatest gift I could ask for 🎁</p>
+                        <p class="quote-text fade-in">With you, every moment becomes magical 💫</p>
+                        <p class="quote-text fade-in">You're my forever love story 💑</p>
+                    </div>
+                    <div class="quote-nav">
+                        <span class="dot active"></span>
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                    </div>
+                </div>
+
+                <div class="love-counter animated-counter">
+                    <h3>Our Beautiful Journey Together</h3>
+                    <div class="counter-decoration">
+                        <i class="fas fa-heart"></i>
+                        <span class="line"></span>
+                        <i class="fas fa-infinity"></i>
+                        <span class="line"></span>
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <div id="loveTimer" class="timer-container">
+                        <div class="time-unit">
+                            <span id="days">123</span>
+                            <label>Days</label>
+                        </div>
+                        <div class="time-unit">
+                            <span id="hours">0</span>
+                            <label>Hours</label>
+                        </div>
+                        <div class="time-unit">
+                            <span id="minutes">0</span>
+                            <label>Minutes</label>
+                        </div>
+                    </div>
+                    <p class="journey-message">Every second with you is precious ❤️</p>
+                </div>
+            </div>
+        </div>
+
+        <button class="memory-btn" onclick="showMemories()">
+            <i class="fas fa-heart"></i>
+            <span>Our Precious Memories</span>
+            <i class="fas fa-heart"></i>
+        </button>
+
+        <!-- Replace the gallery section comment with this code -->
+        <div class="gallery-section" id="memoryGallery">
+            <div class="gallery-grid">
+                <div class="gallery-item" onclick="openLightbox(0)">
+                    <img src="aaa.jpg" alt="Our First Date">
+                    <div class="gallery-caption">
+                        <h3>Our First Date</h3>
+                        <p>The beginning of our beautiful story ❤️</p>
+                    </div>
+                </div>
+                <div class="gallery-item" onclick="openLightbox(1)">
+                    <img src="dd.jpg" alt="Special Moment">
+                    <div class="gallery-caption">
+                        <h3>Sweet Memories</h3>
+                        <p>Every laugh we share is precious ✨</p>
+                    </div>
+                </div>
+                <div class="gallery-item" onclick="openLightbox(2)">
+                    <img src="bb.jpg" alt="Beautiful Times">
+                    <div class="gallery-caption">
+                        <h3>Beautiful Moments</h3>
+                        <p>Creating memories together 💑</p>
+                    </div>
+                </div>
+                <div class="gallery-item" onclick="openLightbox(3)">
+                    <img src="2.jpg" alt="Romantic Date">
+                    <div class="gallery-caption">
+                        <h3>Romantic Evening</h3>
+                        <p>Under the starlit sky 🌟</p>
+                    </div>
+                </div>
+                <div class="gallery-item" onclick="openLightbox(4)">
+                    <img src="cc.jpg" alt="Special Day">
+                    <div class="gallery-caption">
+                        <h3>Our First Hug</h3>
+                        <p>Making every moment count 💕</p>
+                    </div>
+                </div>
+                <div class="gallery-item" onclick="openLightbox(5)">
+                    <img src="ff.jpg" alt="Adventure Time">
+                    <div class="gallery-caption">
+                        <h3>Adventure Together</h3>
+                        <p>Exploring life with you 🌈</p>
+                    </div>
+                </div>
+                <div class="gallery-item" onclick="openLightbox(6)">
+                    <img src="gg.jpg" alt="Sweet Moments">
+                    <div class="gallery-caption">
+                        <h3>Sweet Memories</h3>
+                        <p>Forever in my heart ❤️</p>
+                    </div>
+                </div>
+                <div class="gallery-item" onclick="openLightbox(7)">
+                    <img src="aa.jpg" alt="Love Story">
+                    <div class="gallery-caption">
+                        <h3>Our Love Story</h3>
+                        <p>Writing our story together 📖</p>
+                    </div>
+                </div>
+                <div class="gallery-item" onclick="openLightbox(8)">
+                    <img src="4.jpg" alt="Cherished Memory">
+                    <div class="gallery-caption">
+                        <h3>Cherished Moments</h3>
+                        <p>Every second with you is a blessing 💖</p>
+                    </div>
+                </div>
+                <div class="gallery-item" onclick="openLightbox(9)">
+                    <img src="ee.jpg" alt="Every Moment">
+                    <div class="gallery-caption">
+                        <h3>Every Moment Together</h3>
+                        <p>Making memories with you 💫</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" onclick="openLightbox(10)">
+                    <img src="3.jpg" alt="Forever Love">
+                    <div class="gallery-caption">
+                        <h3>Forever & Always</h3>
+                        <p>My heart belongs to you 💝</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" onclick="openLightbox(11)">
+                    <img src="1.jpg" alt="Greatest Blessing">
+                    <div class="gallery-caption">
+                        <h3>My Greatest Blessing</h3>
+                        <p>You light up my world 🌟</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    <!-- Add romantic particles effect -->
+    <div id="particles-js"></div>
+
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <script src="main.js"></script>
+</body>
+</html>
